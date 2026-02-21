@@ -29,5 +29,7 @@ export const DATA = {
   footerLinks:[
     { label: "LinkedIn", url: "https://linkedin.com/in/roy" },
     { label: "GitHub", url: "https://github.com/Roy-Senghor"}
-        ]
+        ],
+    avatar: "/avatar.jpg",
+    
 };

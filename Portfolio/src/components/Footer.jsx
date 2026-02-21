@@ -13,6 +13,7 @@
           </div>
 <div className="footer-links">
   {DATA.footerLinks.map((l, index) => (
+    /* On utilise l.label pour le texte et index pour la clé unique */
     <a key={index} href={l.url} target="_blank" rel="noreferrer">
       {l.label}
     </a>
